@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it alongside Harvard DASCH DR7, APASS, NASA Swift/BAT, and the literature cited in README.md."
+title: "Four unreported black-hole X-ray transient outbursts on Harvard plates (DASCH DR7) and colour-corrected recurrence-rate reanalysis"
+type: software
+authors:
+  - family-names: "Singh"
+    given-names: "Piousvir"
+license: MIT
+date-released: "2026-12-24"
+version: "0.1.0"
+keywords:
+  - black-hole transients
+  - X-ray binaries
+  - DASCH
+  - Harvard plates
+  - Swift/BAT
+  - recurrence rate
+abstract: "Forced photometry on 25,860 Harvard DASCH DR7 plates finds four unreported black-hole transient outbursts (QZ Vul 1925, MAXI J0637-430 1940, GU Mus 1923, MM Vel 1902) and yields a colour-corrected recurrence rate of 1 per 38.57 yr (95%: 19.58-89.34 yr; P^0.49, p=0.054 with Swift/BAT). Unrefereed; AI-assisted archival analysis."
